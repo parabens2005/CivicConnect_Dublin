@@ -7,4 +7,4 @@
 6. Verify manual address entry, map selection, browser geolocation and the JSON hotspot endpoint.
 7. Check desktop/mobile navigation, keyboard focus, map loading and location permissions. Capture actual screenshots.
 8. Back up existing instance directory before migration; verify account/complaint counts and login after upgrade.
-9. Record repository URL, actual video URL, individual contributions and full AI chats. Do not invent evidence.
+9. Record repository URL, actual video URL, individual contributions. Do not invent evidence.
