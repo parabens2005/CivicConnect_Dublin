@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases
+instance/
+instance-demo/
+*.sqlite3
+*.sqlite
+*.db
+
+# Security and credentials
+.env
+.env.*
+secret.key
+*.pem
+
+# Uploaded photographs
+uploads/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip

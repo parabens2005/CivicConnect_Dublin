@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="panel narrow"><p class="eyebrow">ERROR {{ code }}</p><h1>{{ message }}</h1><a class="button" href="{{ '/dashboard' if g.user else '/' }}">Return to safety</a></section>{% endblock %}
