@@ -51,4 +51,3 @@ Run `python -m unittest discover -s tests -v`. Tests use a temporary database. A
 - Leaflet: https://leafletjs.com/
 - OpenStreetMap: https://www.openstreetmap.org/copyright and https://operations.osmfoundation.org/policies/tiles/
 - Browser Geolocation: https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
-- AI-assisted implementation and revisions: retain full prompts and responses for the assignment and distinguish actual personal contributions. No repository history or demonstration evidence is fabricated.
