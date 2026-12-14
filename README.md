@@ -1,4 +1,4 @@
-# CivicConnect Dublin — V9 Simplified
+# CivicConnect Dublin 
 
 Independent educational complaint-reporting prototype, not an official council service. This edition removes the external catalogue, dataset imports, asset matching and optional reverse geocoder. It keeps the original complaint workflow, three user roles, security controls, maps, notifications and analytics. The bundled instance-demo database contains the uploaded project's 64 synthetic accounts and 500 synthetic complaints. No real infrastructure dataset is included or claimed.
 
